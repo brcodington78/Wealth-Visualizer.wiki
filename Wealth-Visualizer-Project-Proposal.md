@@ -9,12 +9,43 @@ The varying levels of wealth seen throughout the world is incredibly hard to con
 3. Bar graphs need to be clickable and snap to center/space correctly
 
 ## Wireframes
-
+![Wealth Visualizer Wireframe](https://i.imgur.com/ws961su.png)
 
 ## Technologies
 The project will be implemented with the following technologies:
 * D3.js for animations and graphing data.
 * Vanilla js for everything else.
+
+## Implementation Timeline
+Day 1:
+* Learn the basics of D3. Make a real game plan for how to structure my application. 
+* Determine what I other libraries I might need to use
+* Hopefully get a skeleton.
+
+Day 2: 
+* Continue to learn about how to use D3
+* Start learning a new library if needed.
+* Finish app skeleton.
+
+Day 3: 
+* Learn about how to store the data for my application.
+* Get data stored.
+
+Day 4:
+* Have data be visualized on screen.
+* Have bar graphs be clickable and zoomable.
+
+Day 5:
+* Have functional product
+* Clean up app
+* See if any additions are necessary
+
+
+
+
+
+
+
 
 
 
