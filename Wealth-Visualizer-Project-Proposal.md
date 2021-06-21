@@ -7,3 +7,15 @@ The varying levels of wealth seen throughout the world is incredibly hard to con
   * Later transitions to the wealth of billionaires 
 2. Need to be able to scroll horizontally and zoom out.
 3. Bar graphs need to be clickable and snap to center/space correctly
+
+## Wireframes
+
+
+## Technologies
+The project will be implemented with the following technologies:
+* D3.js for animations and graphing data.
+* Vanilla js for everything else.
+
+
+
+
